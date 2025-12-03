@@ -1,0 +1,48 @@
+@font-face {
+    font-family: "Rob";
+    src: url(".fonts/Roboto-VariableFont_wdth,wght.ttf")
+}
+body {
+    font-family: "Rob";
+    background-color: #0f1720;
+    color: #a59ff4;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.info {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.info img {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+}
+.info h1 {
+    font-size: 32px;
+    transition: all;
+}
+.info h1:hover {
+    font-size: 48px;
+    color: blue
+}
+.projects {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 30px;
+}
+.pr {
+    width: 400px;
+}
+.pr img {
+    width: 100%;
+    height: auto;
+}
+.pr p {
+    text-align: center;
+    font-size: 24px;
+}
